@@ -1,0 +1,6 @@
+{
+  "name": "Tal Cafe & Bloom Room",
+  "description": "تل كافيه للقهوة المختصة وبوابة ورشة بلوم روم التعاونية لتزيين الكيك والرسم في التل، ريف دمشق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
